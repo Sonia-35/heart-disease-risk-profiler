@@ -171,12 +171,15 @@ hr {
 }
 
 /* Alerts */
-div[data-testid="div[data-testid="stAlert"] {
-    border-radius: 10px;
+/* Alerts */
+div[data-testid="stAlert"] {
+    background-color: #1B2936 !important;
+    border: 1px solid #35D0C5 !important;
+    border-radius: 10px !important;
 }
-div[data-testid="stAlert"] p,
-div[data-testid="stAlert"] span {
-    color: #17212B !important;
+
+div[data-testid="stAlert"] * {
+    color: #F4F7FB !important;
 }
 </style>
 """, unsafe_allow_html=True)
