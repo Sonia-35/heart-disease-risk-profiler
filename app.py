@@ -171,10 +171,13 @@ hr {
 }
 
 /* Alerts */
-div[data-testid="stAlert"] {
+div[data-testid="div[data-testid="stAlert"] {
     border-radius: 10px;
 }
-
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span {
+    color: #17212B !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
