@@ -169,17 +169,24 @@ hr {
 .stApp a {
     color: #35D0C5;
 }
-
-
 /* Alerts */
-div[data-testid="stAlert"] {
-    background-color: #1B2936 !important;
+div[data-testid="stAlert"],
+div[data-testid="stAlert"] > div {
+    background: #1B2936 !important;
     border: 1px solid #35D0C5 !important;
     border-radius: 10px !important;
 }
 
-div[data-testid="stAlert"] * {
-    color: #F4F7FB !important;
+div[data-testid="stAlert"] p,
+div[data-testid="stAlert"] span,
+div[data-testid="stAlert"] div,
+div[data-testid="stAlert"] svg {
+    color: #FFFFFF !important;
+    fill: #FFFFFF !important;
+}
+
+div[data-testid="stAlert"] [data-testid="stMarkdownContainer"] {
+    color: #FFFFFF !important;
 }
 </style>
 """, unsafe_allow_html=True)
