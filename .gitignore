@@ -3,3 +3,24 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
+# Virtual environments
+venv/
+.venv/
+
+# Python files
+__pycache__/
+*.pyc
+
+# Dataset files
+*.csv
+*.xlsx
+*.zip
+
+# Environment files
+.env
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
