@@ -170,7 +170,7 @@ hr {
     color: #35D0C5;
 }
 
-/* Alerts */
+
 /* Alerts */
 div[data-testid="stAlert"] {
     background-color: #1B2936 !important;
